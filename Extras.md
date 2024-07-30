@@ -29,3 +29,13 @@ We can add a short piece of Gcode to actually check if filament is loaded before
 Now when you don't have a filament loaded and start a print you will get the following prompt which will help you load filament.
 
 ![image](https://github.com/user-attachments/assets/8cc75d19-4e10-4ee2-ade2-5b501c119594)
+
+
+## Keep heated bed on and extruder off during a pause / runout
+
+This is a really needed trick if you ask me. If your printer runs out of a filament overnight and you first attend to your printer 4 hours later, your heated bed is totally cooled down and your print does not stick anymore.
+
+Thankfully someone has a clever macro for that. 
+
+[SET_IDLER.cfg](https://github.com/rootiest/zippy-klipper_config/blob/master/macros/SET_IDLER.cfg)
+
