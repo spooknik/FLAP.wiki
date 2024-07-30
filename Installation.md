@@ -19,6 +19,11 @@ There are two macros you need to assign your filament sensor and unload button t
 
 If you are not certain what your pins are called, check the manual of your mainboard or MCU. Please note that depending on your configuration a `^` before the pin might be required. Please check the [Klipper documentation](https://www.klipper3d.org/Config_Reference.html#micro-controller-configuration) for more details. 
 
+If you do not have a button for unloading, simply comment out this section.
+
+![image](https://github.com/user-attachments/assets/ef4142e7-75a9-4c4b-b643-602809aa225d)
+
+
 Save and restart
 
 ### Step 4.5 (Optional)
