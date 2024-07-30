@@ -1,0 +1,64 @@
+# Installation
+
+### Step 1
+Download [`flap_main.cfg`](https://github.com/spooknik/FLAP/blob/main/flap_main.cfg) and [`flap_temp_control.cfg`](https://github.com/spooknik/FLAP/blob/main/flap_temp_control.cfg). Upload them to your Klipper config folder. 
+
+### Step 2 
+Open `flap_main.cfg` in Klipper
+
+### Step 3 
+Read and adjust any variables you would like. Each variable is explained by the comment.
+
+### Step 4 
+
+Find the section called `PIN ASSIGNMENT`
+
+There are two macros you need to assign your filament sensor and unload button to.
+
+![image](https://github.com/user-attachments/assets/a3a0377d-3f8a-493e-b987-faa670dde0df)
+
+If you are not certain what your pins are called, check the manual of your mainboard or MCU. Please note that depending on your configuration a `^` before the pin might be required. Please check the [Klipper documentation](https://www.klipper3d.org/Config_Reference.html#micro-controller-configuration) for more details. 
+
+Save and restart
+
+### Step 4.5 (Optional)
+
+Open `flap_temp_control.cfg` in Klipper
+
+Here you can add, remove or adjust material profiles. 
+
+![image](https://github.com/user-attachments/assets/50bc9b77-5f1c-4efb-b1fd-3fe701b8b78d)
+
+To add a material, use the following template: `["PLA",215,200,60]`. The first item is the name of the material. It must be in quotes. The 2nd, 3rd, and 4th, numbers are. Extrude temperature, minimum extrude temperature, and heatbed temp, respectively. 
+
+Remember to add or remove commas ass needed between items.
+
+To remove a material, simply delete the item. 
+
+Save and restart
+
+### Step 5 
+
+Open `printer.cfg` in Klipper
+
+Add:
+
+`[include flap_temp_control.cfg]`
+
+`[include flap_main.cfg]`
+
+To the top of the file.
+
+Save and restart.
+
+### Step 6
+
+If you have configured everything correctly, you should have new macros available in Mainsail and you can test by inserting filament. 
+
+Done 🎉
+
+## Troubleshooting
+
+### The filament load prompt (menu) shows up when I pull filament out of the sensor
+You can try to add an `!` to the pin assignment. Like this `^!gpio1`. This inverts the logic of the pin.
+
