@@ -21,7 +21,7 @@ We can add a short piece of Gcode to actually check if filament is loaded before
 ```
   {% if (printer['filament_switch_sensor filament_sense'].filament_detected|lower == 'false')%}
      M118 No Filament Detected!
-     NO_FILAMENT_PROMPT
+     CANCEL_MACRO
   {% endif %}
 ```
 3. Save and restart
