@@ -29,9 +29,7 @@ Here you can add, remove or adjust material profiles.
 
 ![image](https://github.com/user-attachments/assets/50bc9b77-5f1c-4efb-b1fd-3fe701b8b78d)
 
-To add a material, use the following template: `["PLA",215,200,60]`. The first item is the name of the material. It must be in quotes. The 2nd, 3rd, and 4th, numbers are. Extrude temperature, minimum extrude temperature, and heatbed temp, respectively. 
-
-Remember to add or remove commas ass needed between items.
+To add a material, use the following template: `["PLA",215,200,60]`. The first item is the name of the material. It must be in quotes. The 2nd, 3rd, and 4th, numbers are. Extrude temperature, minimum extrude temperature, and heatbed temp, respectively. Remember to add or remove commas as needed between items.
 
 To remove a material, simply delete the item. 
 
