@@ -4,4 +4,4 @@ FLAP wiki
 
 ## [Extras]([Extras](https://github.com/spooknik/FLAP/wiki/Extras))
 
-## [Changelog]([Extras](https://github.com/spooknik/FLAP/wiki/Changelog)
+## [Changelog](https://github.com/spooknik/FLAP/wiki/Changelog)
