@@ -9,7 +9,7 @@ The macros panel will look very cluttered after installing FLÀP, most of the Ma
 These are all you need and are the the main load and unload macros.
 5. Click "Done"
 
-## Adding filament detection at the start of the print
+## 🚧 Adding filament detection at the start of the print 🚧 (This feature is WiP)
 
 Ever start a print but forget to load the filament? Well even if you say no, it can still happen. 
 
@@ -31,7 +31,7 @@ Now when you don't have a filament loaded and start a print you will get the fol
 ![image](https://github.com/user-attachments/assets/8cc75d19-4e10-4ee2-ade2-5b501c119594)
 
 
-## Keep heated bed on and extruder off during a pause / runout
+## 🚧 Keep heated bed on and extruder off during a pause / runout 🚧 (This feature is WiP)
 
 This is a really needed trick if you ask me. If your printer runs out of a filament overnight and you first attend to your printer 4 hours later, your heated bed is totally cooled down and your print does not stick anymore.
 
