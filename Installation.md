@@ -65,3 +65,16 @@ Done 🎉
 ### The filament load prompt (menu) shows up when I pull filament out of the sensor
 You can try to add an `!` to the pin assignment. Like this `^!gpio1`. This inverts the logic of the pin.
 
+### Conflicts with other macros
+FLÀP adds the following macros. These might conflict with macros you already have in your setup. Please check to make sure otherwise errors or unintended behavior might occur. 
+```
+    Filament Load
+    FIlament Unload
+    Filament Runout
+    M600 (Color Change)
+    Pause
+    Resume
+    Cancel
+```
+
+If FLÀP's macros are missing a feature you require, you can of course add it yourself, but this is more of a technical process and it's assumed you know what you are doing. 
