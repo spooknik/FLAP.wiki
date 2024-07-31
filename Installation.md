@@ -65,6 +65,10 @@ Done 🎉
 ### The filament load prompt (menu) shows up when I pull filament out of the sensor
 You can try to add an `!` to the pin assignment. Like this `^!gpio1`. This inverts the logic of the pin.
 
+### Delay for material load prompt (menu) to show up after inserting filament or running macro
+This is caused by having the Console open on the dashboard at the same time. Run the macro on a page without the console and the speed will be greatly improved. 
+I don't have a good work around for this, it logging and showing the console slows things down a bit. 
+
 ### Conflicts with other macros
 FLÀP adds the following macros. These might conflict with macros you already have in your setup. Please check to make sure otherwise errors or unintended behavior might occur. 
 ```
