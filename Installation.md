@@ -50,7 +50,10 @@ Add:
 
 `[include flap_main.cfg]`
 
-To the top of the file.
+```
+[save_variables]
+filename:~/variables.cfg
+```
 
 Save and restart.
 
